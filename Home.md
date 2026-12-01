@@ -2,7 +2,13 @@
 
 Roomwise turns photos of a room into an editable room plan. A single photo from Google Photos or the user's device is enough to start; a spoken brief or a typed goal adds what the user wants to change. Gemini reads the photos and the recording, the user reviews the results, and a Google ADK workflow suggests and explains a new furniture arrangement. Rooms and saved plan versions are stored per account in Firestore.
 
-**Team:** Sean · Priyansh · Shubham · Linn  
+**Team** (student name ~ GitHub username):
+
+- Sean Farmer ~ [sean10203040](https://github.com/sean10203040)
+- Priyansh Patel ~ [priyanshpatel-ux](https://github.com/priyanshpatel-ux)
+- Shubham Malviya ~ [Decoy-Devil](https://github.com/Decoy-Devil)
+- Linn Khant Cho ~ [LinnKhantCho2002](https://github.com/LinnKhantCho2002)
+
 **Course:** CS651 Web Systems, California State University, East Bay
 
 | | |
