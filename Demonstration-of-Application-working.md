@@ -20,7 +20,7 @@ These November 24 screenshots follow an assisted production verification run in 
 
 ![Original and proposed floor plans with the agent’s explanation](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/linn-agent-output.png)
 
-The agents run inside the Roomwise Cloud Run service. The November 30 deployment view below shows the current release carrying 100% of traffic. The November 24 execution trace above comes from the earlier revision used for that run.
+The agents run inside the Roomwise Cloud Run service. The November 30 deployment view below shows the revision carrying 100% of traffic when the screenshot was taken. The November 24 execution trace above comes from the earlier revision used for that run.
 
 ![Roomwise Cloud Run service, region and active revision with 100 percent traffic](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/cloud-run-revision.png)
 

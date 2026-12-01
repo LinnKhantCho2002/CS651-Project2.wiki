@@ -12,6 +12,10 @@ Checked November 30, 2026. Start on the [Project 1 front page](https://cs651-roo
 | Analytics and logging | The published analytics reports, daily CSV and provider log attachment opened without sign-in. The November 27 GA4 Events report showed 11 `gemini_api_call` events. A fresh Data API read was denied on November 30, so the historical count is dated to the earlier report. The published telemetry includes Google sign-in and Photos OAuth, Gemini photo/audio and layout calls. [[Analytics-Logging]] |
 | Course artifacts | The public wiki, proposal draft PDF, presentation PDF, both analytics PDFs and five historical board screenshots opened without sign-in. The live GitHub Project requires access. The images in [[Description]] are the public record of board progress. |
 
+### Account display update
+
+Later on November 30, revision `roomwise-account-4d5e651451c0` received 100% of default traffic. Before the update, a returning user could see **Login** in the header and **Signed in** on the same page. Reloading the deployed page in the same signed-in Safari session showed the account name in the header and **Open your workspace** in the card. The header uses the account email when a display name is unavailable. [Navigation fix](https://github.com/LinnKhantCho2002/CS651-Project2/pull/107)
+
 ## Scope of the November 30 checks
 
 The [[Demonstration of Application working]] shows Linn’s photo-and-voice run through saving, Shubham’s typed bedroom goal and its 2D and 3D layouts, and earlier Google Photos imports from two accounts. The checks did not establish how results changed when only the room photo or only the spoken goal changed. The sign-in and Google Photos checks covered enrolled test accounts. Anyone can explore the [example room](https://roomwise-348532082235.us-west1.run.app/app.html?example=1#editor).
