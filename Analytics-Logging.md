@@ -15,6 +15,10 @@ The live **Analytics** dashboard is restricted to authorized team accounts. Fire
 
 The dashboard shows Roomwise activity recorded by Cloud Run separately from Google Analytics reports. Firestore stores date buckets with counts of successful actions and no user or project identifiers. Counts begin at deployment, group by UTC day, and include any verification actions performed on the live app. GA4 historical totals follow the property time zone and realtime event counts cover the last 30 minutes. A GA4 reporting error does not remove the Roomwise counts or appear as zero Google Analytics traffic.
 
+![Roomwise dashboard showing application counters, GA4 totals and realtime events on November 18](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/analytics-dashboard-nov18.png)
+
+In this November 18 dashboard capture, Roomwise had recorded two project saves. The GA4 realtime panel showed 17 page views in the preceding 30 minutes. The 61 active users reported later come from the October 31–November 29 reporting window in Version 2.
+
 Client instrumentation covers sanitized page visits, signed-in workspace usage, selected-photo imports, completed recordings, analysis starts/failures, reviewed layouts, and save starts. Server instrumentation records workflow milestones and emits `gemini_api_call` for each attempted photo, audio, or ADK model call, with its operation and outcome. Server GA4 delivery uses valid browser client and session IDs. A browser blocking analytics therefore also prevents that session's correlated server events. Roomwise still records structured Cloud Logging entries for those provider calls.
 
 [Download the four-page Analytics&Logging report](https://github.com/user-attachments/files/35638684/Analytics.Logging.pdf) · [Daily figures transcribed from GA4](https://github.com/user-attachments/files/35638685/ga4-daily-2026-11-18_to_26.csv)
@@ -112,6 +116,8 @@ The `finally` block writes the entry whether the provider call succeeds or throw
 | 20:31:51 | Gemini / ADK `room_requirements` | Completed | 2,802 ms |
 | 20:31:57 | Gemini / ADK `room_layout` | Completed | 5,741 ms |
 | 20:32:04 | Gemini / ADK `room_explanation` | Completed | 7,445 ms |
+
+![Cloud Logs Explorer entries for requirements, layout and explanation with the duration of each call](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/adk-execution.png)
 
 The final three rows share a request on revision `roomwise-00034-wuy`. In this example, the explanation took the longest of the three stages. [Sanitized Cloud Logging export](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/adk-execution.json) · [[Demonstration of Application working]]
 

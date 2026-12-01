@@ -13,6 +13,13 @@ Roomwise helps people plan with the furniture they already own. They can pick ph
 - [Example room, no sign-in needed](https://roomwise-348532082235.us-west1.run.app/app.html?example=1#editor)
 - [Source code](https://github.com/LinnKhantCho2002/CS651-Project2)
 
-Roomwise grows out of our Project 1 static site, which reused Sean's Launchpad starter and is hosted on AWS S3. Project 2 keeps the original React room editor and adds sign-in, photo and voice input, AI analysis, agent suggestions and persistent storage.
+## From Project 1 to Project 2
+
+| Stage | What ran there |
+| --- | --- |
+| Project 1, Part 1 | The React website and room editor grew out of Sean Farmer’s Launchpad starter. [Website source](https://github.com/sean10203040/CS651-Website-Project) |
+| Project 1, Part 2 | An Apache container served the compiled website on an EC2 instance. The deployment repository records the demonstration and identifies the instance as stopped. [EC2 and Docker deployment](https://github.com/LinnKhantCho2002/CS651-Project1-Part2) |
+| Project 1, Part 3 | S3 serves the compiled static files. **About**, **Contact** and **Explore an example** stay on the S3 site. **Plan my room** opens the Cloud Run sign-in page. [S3 front page](https://cs651-roomwise-lcho-fd7932e.s3.us-east-1.amazonaws.com/index.html) |
+| Project 2 | Cloud Run serves the React workspace and Express API from one Docker image. Google sign-in takes place on this site. Express verifies the Firebase ID token and uses its user ID to access saved rooms. [[Description]] shows the media and planning services. |
 
 Google sign-in and Google Photos are in OAuth **Testing** mode, so only accounts added as test users can sign in. The example room works for anyone.
