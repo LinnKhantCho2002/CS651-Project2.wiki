@@ -46,6 +46,12 @@ The agents run inside the Roomwise Cloud Run service. The November 30 deployment
 
 ![Firestore console showing the edited test project and desk position](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/firestore-after.png)
 
+## Recording a memo in the current editor
+
+In a separate November 30 local browser check, Chrome supplied synthetic microphone input to the application’s native recorder. At three seconds, the editor showed the running timer and **Stop recording**. Stopping produced a clip that played in the browser. This check used no model calls. The production result above used the uploaded memo.
+
+![Current room editor recording a three-second voice memo with stop and cancel controls](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/recording-in-progress.png)
+
 ## Feature checklist
 
 | Feature | How to see it |
