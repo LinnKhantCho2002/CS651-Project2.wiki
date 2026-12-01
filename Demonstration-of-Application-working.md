@@ -36,7 +36,7 @@ The agents run inside the Roomwise Cloud Run service. The November 30 deployment
 
 ## Shubham Malviya’s bedroom layout
 
-Shubham used Roomwise on Cloud Run with a bedroom photo and a typed goal. He wanted to orient his bed toward the window and move his workspace away from the clutter. The voice recorder is idle in this capture.
+Shubham used Roomwise on Cloud Run with a bedroom photo and a typed goal. He wanted to orient his bed toward the window and move his workspace away from the clutter. The voice recorder is idle in this capture. The sidebar identifies Shubham’s verified account. His email address is redacted.
 
 ![Shubham’s bedroom photo and typed goal in the room editor](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/shubham-brief.png)
 
