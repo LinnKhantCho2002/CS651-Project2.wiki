@@ -8,10 +8,12 @@ The full walkthrough is in the [[YouTube Video]]. This page lists what each part
 | --- | --- |
 | Google sign-in | [Sign in](https://roomwise-348532082235.us-west1.run.app/login.html) → **Continue with Google** |
 | Google Photos import | **Room photos → Connect Google Photos → Choose room photos**; thumbnails appear after selection |
-| Fresh voice brief | **Voice brief → Record voice brief**, stop, then play it back |
+| Device photo upload | **Upload from device**: up to three JPEG, PNG or WebP photos. A single photo is enough to start |
+| Voice brief or typed goal (optional) | **Record voice brief**, stop, then play it back; or **Add a goal (optional)** |
 | Gemini analysis | **Analyze room**: detected furniture, transcript, extracted goals and uncertainty |
+| Estimated draft | After analysis the editor opens an estimated first draft in 2D and 3D; **Build with estimates** works before measurements are entered |
 | Review and measurements | Correct items and goals, confirm room width, depth and doorway |
-| Editable layout | **Build editable layout**: floor plan and 3D view; drag or rotate furniture |
+| Editable layout | **Build editable layout** / **Update editable layout**: floor plan and 3D view; drag, resize or rotate furniture |
 | ADK suggestion | **Suggest a new layout**: compare current and proposed positions, read the explanation, **Apply suggested layout** |
 | Save and update | **Save room**, then move a piece and **Save changes** |
 | Plan versions | **Versions and print → Save plan version**, **View version**, **Print moving plan** |
@@ -41,6 +43,10 @@ The full walkthrough is in the [[YouTube Video]]. This page lists what each part
 <img alt="Project recovered" src="https://raw.githubusercontent.com/LinnKhantCho2002/CS651-Project2/main/docs/evidence/sprint-2/live-project-recovered.png" />
 
 **Gemini photo and audio analysis in production (November 24).** Cloud Logging shows a photo analysis completing in 13.7 s and the audio analysis of the same request in 2.7 s, and ADK layout calls running. See [[Analytics+Logging]].
+
+## Photo-first check (November 30)
+
+A Chrome session uploaded one sample living-room photo from the device and skipped the voice memo, typed goal and measurements. Against real Vertex AI and Firestore, one Gemini photo call took 11.8 seconds and found eight pieces (sofa, side table, coffee table, armchair, bookshelf, desk, desk chair, floor lamp). The editor opened an estimated 4.8 × 4 m draft; the tester resized, moved and rotated a piece, opened the 3D view, saved, refreshed and reopened the same room. A separate check added the typed goal "Leave the window accessible", which survived analysis and saving. On the deployed site, the Project 1 homepage's **Plan my room** button reached the Cloud Run sign-in. [Test notes](https://github.com/LinnKhantCho2002/CS651-Project2/blob/main/docs/evidence/sprint-2/local-verification/2026-11-30-photo-first.md)
 
 ## Release checks (November 29)
 
