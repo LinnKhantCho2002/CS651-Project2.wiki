@@ -2,7 +2,7 @@
 
 **Repository:** https://github.com/LinnKhantCho2002/CS651-Project2 (public)
 
-The repository contains the application source, HTML, CSS, bundled room illustrations and example images, other shipped media, tests, build scripts, Dockerfile, Firestore rules and documentation. User-uploaded photos and voice recordings are runtime inputs. [Public pages and image assets](https://github.com/LinnKhantCho2002/CS651-Project2/tree/main/frontend/public) Credentials, OAuth tokens and user media are deliberately kept out of Git.
+The repository contains the application source, HTML, CSS, bundled room illustrations and example images, other shipped media, tests, build scripts, Dockerfile, Firestore rules and documentation. The app processes user photos and voice recordings at runtime. Credentials, OAuth tokens and user media stay outside the repository. [Public pages and image assets](https://github.com/LinnKhantCho2002/CS651-Project2/tree/main/frontend/public)
 
 | Folder | What's in it |
 | --- | --- |

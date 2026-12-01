@@ -12,4 +12,4 @@
 - [[YouTube Video]]
 - [[Analytics and logging|Analytics-Logging]]
 
-[Live app](https://roomwise-348532082235.us-west1.run.app) · [Code](https://github.com/LinnKhantCho2002/CS651-Project2) · [Board](https://github.com/users/LinnKhantCho2002/projects/1)
+[Live app](https://roomwise-348532082235.us-west1.run.app) · [Code](https://github.com/LinnKhantCho2002/CS651-Project2) · [Board history](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/Description#issue-board-progress)

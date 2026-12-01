@@ -1,42 +1,33 @@
-# Roomwise: CS651 Project 2
+# Roomwise
 
-Roomwise turns photos of a room into an editable room plan. A single photo from Google Photos or the user's device is enough to start; a spoken brief or a typed goal adds what the user wants to change. Gemini reads the photos and the recording, the user reviews the results, and a Google ADK workflow suggests and explains a new furniture arrangement. Rooms and saved plan versions are stored per account in Firestore.
+Roomwise helps you rearrange furniture you already own. Choose a room photo to get an estimated floor plan, then explore it in 2D or 3D. You can add a goal by voice or text, compare a suggested arrangement with the original, and save the layout to your account.
 
-**Team** (student name ~ GitHub username):
+[Explore the example room without signing in](https://roomwise-348532082235.us-west1.run.app/app.html?example=1#editor) · [Open the live application](https://roomwise-348532082235.us-west1.run.app) · [Project 1 front page](https://cs651-roomwise-lcho-fd7932e.s3.us-east-1.amazonaws.com/index.html)
 
-- Sean Farmer ~ [sean10203040](https://github.com/sean10203040)
-- Priyansh Patel ~ [priyanshpatel-ux](https://github.com/priyanshpatel-ux)
-- Shubham Malviya ~ [Decoy-Devil](https://github.com/Decoy-Devil)
-- Linn Khant Cho ~ [LinnKhantCho2002](https://github.com/LinnKhantCho2002)
+The example is open to everyone. Google sign-in and Google Photos access are available to enrolled test accounts.
 
-**Course:** CS651 Web Systems, California State University, East Bay
+## Explore the project
 
-| | |
+| Page | What you’ll find |
 | --- | --- |
-| Live application (Cloud Run) | https://roomwise-348532082235.us-west1.run.app |
-| Sign in | https://roomwise-348532082235.us-west1.run.app/login.html |
-| Example room (no sign-in) | https://roomwise-348532082235.us-west1.run.app/app.html?example=1#editor |
-| Project 1 entry site (AWS S3) | https://cs651-roomwise-lcho-fd7932e.s3.us-east-1.amazonaws.com/index.html |
-| Source code | https://github.com/LinnKhantCho2002/CS651-Project2 |
-| Issue board | https://github.com/users/LinnKhantCho2002/projects/1 |
-| Deliverables tracker | [#46](https://github.com/LinnKhantCho2002/CS651-Project2/issues/46) |
+| [Getting started](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/Intro) | How to go from a room photo to an editable layout |
+| [Room walkthrough](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/Demonstration-of-Application-working) | Screenshots of one room from Google Photos import and voice input through the saved arrangement |
+| [Architecture and development](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/Description) | The system diagram, the three planning agents, source files and development history |
+| [Firestore database](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/Google-Database) | What Firestore stores and how a room changes when the user edits it |
+| [Analytics and logging](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/Analytics-Logging) | Usage charts, interpretation, measurement limits and API logs |
+| [Source code](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/Code) | The public repository, local setup and deployment |
+| [Code conventions](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/Code-Styling-and-Comments) | Naming, comments, validation and tests |
+| [Original proposal](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/proposal) | The original design and interface mockups |
+| [Release verification](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/Release-verification) | Browser, deployment and integration checks for the November 30 release |
+| [Presentation](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/YouTube-Video) | Presentation slides and recording availability |
 
-[[Release verification|Release-verification]] summarizes production checks, component tests and the state of the issue board on November 30.
+## Project team
 
-The [[Description]] page shows the system and its ADK agents. [[Demonstration of Application working]] follows a saved room from photo and voice input to the applied layout. [[Google Database]] shows the corresponding types of data operations in the Firestore console.
+Roomwise was built for CS651 Web Systems at California State University, East Bay.
 
-## Required pages
+- Sean Farmer · [sean10203040](https://github.com/sean10203040)
+- Priyansh Patel · [priyanshpatel-ux](https://github.com/priyanshpatel-ux)
+- Shubham Malviya · [Decoy-Devil](https://github.com/Decoy-Devil)
+- Linn Khant Cho · [LinnKhantCho2002](https://github.com/LinnKhantCho2002)
 
-| Page | Rubric points |
-| --- | ---: |
-| [[proposal]] | Proposal (20) |
-| [[Intro]] | 5 |
-| [[Description]] | 5 |
-| [[Demonstration of Application working]] | 10 |
-| [[Google Database]] | 15 |
-| [[Code Styling and Comments]] | 20 |
-| [[Code]] | 5 |
-| [[YouTube Video]] | 25 |
-| [Analytics+Logging](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/Analytics-Logging) | Canvas rows total 45: implementation 15, visualization 5, interpretation 5, limitations 5, logging 15 |
-
-Course requirements: [Project 2](https://borg.csueastbay.edu/~grewe/CS651/Project2New.html) · [Analytics](https://borg.csueastbay.edu/~grewe/CS651/Projects/Project1_Analytics.html)
+[Course project brief](https://borg.csueastbay.edu/~grewe/CS651/Project2New.html) · [Course analytics requirements](https://borg.csueastbay.edu/~grewe/CS651/Projects/Project1_Analytics.html)

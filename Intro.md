@@ -2,7 +2,7 @@
 
 **Roomwise** is a photo and voice guided room planner, built for CS651 Project 2 by Sean Farmer ~ sean10203040, Priyansh Patel ~ priyanshpatel-ux, Shubham Malviya ~ Decoy-Devil, Linn Khant Cho ~ LinnKhantCho2002.
 
-People usually want to rearrange the furniture they already have, not buy new things. Roomwise lets a user pick photos of their room from Google Photos or upload them from their device, optionally say or type what they want to change, and get an editable floor plan and 3D view with suggested moves and the reasons behind them. A single photo is enough to start.
+Roomwise helps people plan with the furniture they already own. They can pick photos of their room from Google Photos or upload them from their device, optionally say or type what they want to change, and get an editable floor plan and 3D view with suggested moves and the reasons behind them. A single photo is enough to start.
 
 **How it works, in one line:** sign in with Google → choose room photos (Google Photos or device) → optionally record a voice brief or type a goal → Gemini reads them → get an estimated draft layout → review and confirm measurements → ask the ADK agents for a suggestion → save the room and plan versions to Firestore.
 

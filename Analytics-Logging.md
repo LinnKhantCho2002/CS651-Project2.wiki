@@ -11,7 +11,7 @@ There are two versions of our Analytics & Logging report, kept separate and date
 
 Roomwise switched to standalone GA4 property `565181923`, web stream `16371078052`, measurement ID `G-CBN54L7TCT` on November 18, 2026. The property reports in Pacific time. Roomwise initializes Google's `gtag.js` in the browser and sends server events from Express using GA4 Measurement Protocol and Node's `fetch`. The Measurement Protocol secret comes from Secret Manager as `GA4_API_SECRET`. The Cloud Run service account has property-level Viewer access for the Data API.
 
-Open **Analytics** from the signed-in Roomwise workspace. Set `ANALYTICS_DASHBOARD_ENABLED=true` to enable dashboard access. Set `ANALYTICS_VIEWER_EMAILS` to a comma-separated list of team Google sign-in addresses. Roomwise verifies the Google sign-in and email through Firebase before granting dashboard access, including on first sign-in. Existing app administrators and the UID in `ANALYTICS_VIEWER_UID` also have access. Set `GA4_PROPERTY_ID` for the Google Analytics section. The runtime service account requests the `analytics.readonly` scope. A GA4 property administrator can add that service account as a property Viewer.
+The live **Analytics** dashboard is restricted to authorized team accounts. Firebase verifies the signed-in identity before Roomwise grants access. Express requests read-only GA4 reports through the runtime service account. The charts and reports below are public.
 
 The dashboard shows Roomwise activity recorded by Cloud Run separately from Google Analytics reports. Firestore stores date buckets with counts of successful actions and no user or project identifiers. Counts begin at deployment, group by UTC day, and include any verification actions performed on the live app. GA4 historical totals follow the property time zone and realtime event counts cover the last 30 minutes. A GA4 reporting error does not remove the Roomwise counts or appear as zero Google Analytics traffic.
 
@@ -134,7 +134,7 @@ This version is Sean's GA4 dashboard report. It uses GA4 totals read from the Ro
 ![GA4 counts for the nested 30-day and 7-day reporting windows ending November 29](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/ga4-overlapping-windows.png)
 
 ### Metric 1: Active users
-**Graph:** page 3 of the PDF. **Trend:** 56 of the 61 users (91.8%) were active in the last week, consistent with recent recruitment. **Limitations:** this is not retention; the same person can appear in both windows, and cookies, privacy settings and multiple devices affect the count. The roughly 100 people the team invited are an estimate, not a denominator.
+**Graph:** page 3 of the PDF. **Trend:** GA4 measured 56 of the 61 active users (91.8%) in the final week. The reports do not identify what brought those users to Roomwise. **Limitations:** this is not retention; the same person can appear in both windows, and cookies, privacy settings and multiple devices affect the count. These counts do not show how many invited people used the app.
 
 ### Metric 2: Sessions
 **Graph:** page 4. **Trend:** 61 of 70 sessions (87.1%) began in the last week; about 1.15 sessions per active user over 30 days. **Limitations:** overlapping, unequal windows cannot show week-over-week growth, and 70 sessions are not 70 people. Team testing is mixed with outside traffic.

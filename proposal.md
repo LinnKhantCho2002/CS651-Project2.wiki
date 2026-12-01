@@ -1,8 +1,8 @@
-# proposal
+# Roomwise proposal
 
 **[Download the proposal (PDF, 11 pages)](https://github.com/user-attachments/files/35638681/Roomwise-Project2-Proposal.pdf)** · Dated October 11, 2026 · Team: Sean Farmer ~ sean10203040, Priyansh Patel ~ priyanshpatel-ux, Shubham Malviya ~ Decoy-Devil, Linn Khant Cho ~ LinnKhantCho2002
 
-The PDF is the team's proposal draft ("Proposed design for team review"). It covers the app's purpose, Google sign-in and Google Photos access, Gemini photo and audio processing, the three-agent ADK design, the Firestore structure, reuse of the Project 1 frontend, three interface mockups, the system diagram and the flow of control.
+This October 11 draft documents the original design. It covers the app's purpose, Google sign-in and Google Photos access, Gemini photo and audio processing, the three-agent ADK design, the Firestore structure, reuse of the Project 1 frontend, three interface mockups, the system diagram and the flow of control.
 
 ## Purpose
 
@@ -35,7 +35,7 @@ The PDF contains one mockup per screen:
 | ADK workflow: Requirements, Layout and Explanation agents with a geometry validation tool | Yes (issues [#41](https://github.com/LinnKhantCho2002/CS651-Project2/issues/41)–[#43](https://github.com/LinnKhantCho2002/CS651-Project2/issues/43)) |
 | Firestore projects, analyses and plan history with full CRUD | Yes |
 | GA4 (client and server) and Cloud Logging | Yes; see [Analytics+Logging](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/Analytics-Logging) |
-| Launch from the Project 1 AWS site | Yes. The Project 1 site's Login link opens the Roomwise sign-in on Cloud Run ([Project 1 PR #1](https://github.com/LinnKhantCho2002/CS651-Project1-Part3/pull/1)). The updated site runs in the Learner Lab bucket `cs651-roomwise-lcho-fd7932e`. The original Part 3 bucket (`cs651-project1-part3-roomwise-20261005-ppatel-v2`) was hosted in Priyansh's personal AWS account, not his university Learner Lab account |
+| Launch from the Project 1 AWS site | The Project 1 front page is hosted on Amazon S3. **Plan my room** opens the Project 2 sign-in on Cloud Run. [Original integration](https://github.com/LinnKhantCho2002/CS651-Project1-Part3/pull/1) · [Updated navigation](https://github.com/LinnKhantCho2002/CS651-Project1-Part3/pull/2) |
 | Raw media in private Cloud Storage if retention were needed | Not needed. Photos and recordings are processed in memory and never stored |
 
-**Vision.** The course page asks for the Google Vision API. As the proposal states, Roomwise uses Gemini on Vertex AI for image understanding: it returns structured furniture observations, positions and uncertainty that the review screen and ADK agents use directly.
+For image understanding, the proposed design uses Gemini on Vertex AI. Its furniture observations, estimated positions and uncertainty feed the review screen and the planning agents. The course brief also lists the Google Vision API. Roomwise uses Gemini for this part of the workflow.
