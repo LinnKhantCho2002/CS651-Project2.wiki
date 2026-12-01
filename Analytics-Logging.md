@@ -1,6 +1,6 @@
 # Analytics+Logging
 
-There are two versions of our Analytics & Logging report, kept separate and dated. **Version 1** was read on November 27 and plots daily values for November 18 to 26. **Version 2** is Sean's GA4 dashboard report, read on November 29, with 30-day and 7-day totals. The final presentation uses Version 2. The implementation described is the same in both.
+There are two versions of our Analytics & Logging report, kept separate and dated. **Version 1** was read on November 27 and plots daily values for November 18 to 26. **Version 2** is Sean's GA4 dashboard report, read on November 29, with 30-day and 7-day totals. The implementation described is the same in both.
 
 - [Version 1: November 27 reading, daily values](#version-1-report-read-november-27-2026-daily-values-november-18-to-26)
 - [Version 2: November 29 reading, 30-day and 7-day totals](#version-2-report-read-november-29-2026-30-day-and-7-day-totals)

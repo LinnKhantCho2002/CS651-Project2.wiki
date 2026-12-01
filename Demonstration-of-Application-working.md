@@ -1,32 +1,20 @@
 # Demonstration of Application working
 
-The [[YouTube Video]] page links the presentation slides and tracks publication of the recording. [[Release-verification]] records the November 30 checks. This page lists what each part of the app does and the evidence that it works on the deployed service.
-
-## Teammate result screenshots
-
-Capture the same sequence in each teammate’s own account. Use the same room name throughout one person’s sequence so the reader can follow their result. Each teammate can use a different room.
-
-| Capture | What should be visible |
-| --- | --- |
-| 1. Baseline result | Select a room photo through Google Photos, record a short goal and analyze. Capture the room name, a detected piece and the resulting goal or layout. This is the individual result screenshot. |
-| 2. Changed photo | Add another view of the same room to Google Photos. Show the new photo in the account. Keep the original voice clip if available and analyze with the new view included. Capture the actual inventory difference, or record that the model found none. |
-| 3. Changed voice | Keep the photo selection fixed. Record a different goal and capture the playable memo. After analysis, capture the new transcript or extracted goal next to the earlier result. |
-
-Use separate captures when the input and result appear on different screens. Caption each with the teammate’s name, room name and observed change. Crop out email addresses, account IDs and unrelated photos. The October import screenshots below document account access. Linn’s reference run is below. Shubham’s independent result and the controlled changed-photo and changed-voice comparisons are still pending.
+Roomwise used a room photo and a spoken goal to suggest a furniture arrangement. The screenshots follow the inputs, Gemini results, agent suggestion and saved layout. [[Release-verification]] describes the deployed service and the browser checks.
 
 ## Linn Khant Cho’s result — Window desk and clear entry
 
 These November 24 screenshots follow an assisted production verification run in Linn’s account. They show the interface at the time of the run.
 
-**1. Acquire the photo and voice memo.** Google Photos supplied the selected room image. A seven-second synthesized test memo was uploaded through **Choose a voice memo**. The browser shows it ready for playback and analysis. This documents audio upload and processing. A presenter can use **Record voice brief** to demonstrate their own microphone.
+**1. Photo and voice input.** Google Photos supplied the selected room image. A seven-second synthesized test memo was uploaded through **Choose a voice memo**. The browser shows it ready for playback and analysis.
 
 ![Imported room photo, seven-second memo and playback controls](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/linn-photo-voice.png)
 
-**2. Read the Gemini output.** The photo analysis identified a green upholstered sofa and wooden coffee table. The audio transcript requests a desk by the window, a clear lower-left entrance and retention of the sofa and coffee table. The review form separates goals, items to keep and requested changes.
+**2. Gemini results.** The photo analysis identified a green upholstered sofa and wooden coffee table. The audio transcript requests a desk by the window, a clear lower-left entrance and retention of the sofa and coffee table. The review form separates goals, items to keep and requested changes.
 
 ![Furniture inventory and source photo beside the transcript and extracted goals](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/linn-gemini-results.png)
 
-**3. Inspect the agent execution and suggestion.** Cloud Logging recorded the requirements, layout and explanation stages under one request on Cloud Run revision `roomwise-00034-wuy`. The proposed arrangement moves the desk and chair near the window and keeps the entrance clear. The editor lets the user compare, apply or keep the current layout.
+**3. Agent execution and suggested layout.** Cloud Logging recorded the requirements, layout and explanation stages under one request on Cloud Run revision `roomwise-00034-wuy`. The proposed arrangement moves the desk and chair near the window and keeps the entrance clear. The editor lets the user compare, apply or keep the current layout.
 
 ![Google Cloud Logs Explorer showing three completed ADK stage calls](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/adk-execution.png)
 
@@ -36,13 +24,13 @@ The agents run inside the Roomwise Cloud Run service. The November 30 deployment
 
 ![Roomwise Cloud Run service, region and active revision with 100 percent traffic](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/cloud-run-revision.png)
 
-**4. Apply and save.** The editor shows the writing desk selected in the applied arrangement. The saved-room library confirms that *Window desk and clear entry* is saved.
+**4. Applied and saved layout.** The editor shows the writing desk selected in the applied arrangement. The saved-room library confirms that *Window desk and clear entry* is saved.
 
 ![Applied layout with writing desk selected by the window](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/linn-applied-layout.png)
 
 ![Roomwise confirms the named project was saved](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/linn-saved-room.png)
 
-**5. Verify stored data.** The following console capture is from a separate November 30 database check. The [[Google Database]] page shows the same test document before an edit, after the edit and after deletion.
+**5. Stored room data.** The following console capture is from a separate November 30 database check. The [[Google Database]] page shows the same test document before an edit, after the edit and after deletion.
 
 ![Firestore console showing the edited test project and desk position](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/firestore-after.png)
 
@@ -52,9 +40,9 @@ In a separate November 30 local browser check, Chrome supplied synthetic microph
 
 ![Current room editor recording a three-second voice memo with stop and cancel controls](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/recording-in-progress.png)
 
-## Feature checklist
+## Application features
 
-| Feature | How to see it |
+| Feature | Where it appears in Roomwise |
 | --- | --- |
 | Google sign-in | [Sign in](https://roomwise-348532082235.us-west1.run.app/login.html) → **Continue with Google** |
 | Google Photos import | **Room photos → Connect Google Photos → Choose room photos**; thumbnails appear after selection |
@@ -105,9 +93,5 @@ A Chrome session uploaded one sample living-room photo from the device and skipp
 - Deployed pages (home, About, Contact, Privacy, sign-in, example editor, analytics) loaded in Chrome with no failed requests.
 - A signed-in Safari session rotated a side table, saved, reopened it and saw the change.
 - A localhost run against real Vertex AI and Firestore analyzed photos with WebM and MP4 audio, then created, reopened, updated and deleted the projects.
-
-## Still to record
-
-Shubham’s independent result, the controlled photo and voice comparisons and the unlisted presentation recording remain outstanding. The professor’s production sign-in and Photos access also await direct confirmation.
 
 [Full verification notes](https://github.com/LinnKhantCho2002/CS651-Project2/blob/main/docs/sprint-2.md)

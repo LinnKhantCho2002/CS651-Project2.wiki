@@ -64,8 +64,6 @@ On November 30 Pacific time, the real Express project endpoints ran locally unde
 
 **Delete.** `DELETE /api/projects/:id` returned 204. The console reported the document absent, and an independent Firestore read confirmed its removal.
 
-## Seeing it in the console
-
-The planned [[YouTube Video]] demonstration covers a room before and after an edit, a new plan version appearing under `plans`, and a deleted room disappearing.
+## Implementation references
 
 [Firestore code](https://github.com/LinnKhantCho2002/CS651-Project2/blob/main/backend/src/services/projects.js) · [Security rules](https://github.com/LinnKhantCho2002/CS651-Project2/blob/main/firestore.rules) · [Plan history design](https://github.com/LinnKhantCho2002/CS651-Project2/blob/main/docs/plan-history.md)

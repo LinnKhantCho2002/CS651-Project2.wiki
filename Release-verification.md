@@ -12,15 +12,12 @@ Checked November 30, 2026. Start on the [Project 1 front page](https://cs651-roo
 | Analytics and logging | The published analytics reports, daily CSV and provider log attachment opened without sign-in. The November 27 GA4 Events report showed 11 `gemini_api_call` events. A fresh Data API read was denied on November 30, so the historical count is dated to the earlier report. The published telemetry includes Google sign-in and Photos OAuth, Gemini photo/audio and layout calls. [[Analytics-Logging]] |
 | Course artifacts | The public wiki, proposal draft PDF, presentation PDF, both analytics PDFs and five historical board screenshots opened without sign-in. The live GitHub Project requires access. The images in [[Description]] are the public record of board progress. |
 
-## Evidence still outstanding at closeout
+## Scope of the November 30 checks
 
-| Item | What is still needed |
-| --- | --- |
-| Presentation and demonstration | The [[YouTube Video]] page links the slides. A playable unlisted video and Shubham’s independent result and the controlled changed-photo and changed-voice comparisons still need a published reference. Linn’s November 24 room, voice memo, Gemini results, ADK output and saved layout are now shown in [[Demonstration of Application working]]. |
-| Access | Earlier enrolled accounts exercised Google sign-in and Photos. Direct confirmation of the professor’s production sign-in and Photos selection remains outstanding. |
-| Analytics participants | GA4 reports usage across browsers and accounts. A dated recruitment or observation record is needed to verify how many distinct outside testers participated. |
-| Meeting and submission records | Dated meeting minutes with attendees, decisions and owners, the original Canvas proposal confirmation and the final submission receipt remain unverified. |
+The [[Demonstration of Application working]] documents one complete production run in Linn’s account and earlier Google Photos imports from two accounts. The checks did not establish how results changed when only the room photo or only the spoken goal changed. Production sign-in and Photos access were verified for enrolled accounts. Instructor access was unconfirmed.
 
-The [deliverables tracker](https://github.com/LinnKhantCho2002/CS651-Project2/issues/46) preserves unchecked coursework items. On the [issue board](https://github.com/users/LinnKhantCho2002/projects/1), **Closed with evidence outstanding** identifies trackers retired while an acceptance or submission item above was unverified.
+The [[analytics reports|Analytics-Logging]] describe measured activity across browsers and accounts. The number of distinct outside testers could not be verified from those events.
+
+## Issue board
 
 GitHub reported 86 closed repository issues and zero open issues or pull requests. The closed Project contains 85 cards. Of those, 79 are Done and six carry outstanding evidence, covering [client analytics](https://github.com/LinnKhantCho2002/CS651-Project2/issues/20), [course wiki and access](https://github.com/LinnKhantCho2002/CS651-Project2/issues/23), [integrated demonstration](https://github.com/LinnKhantCho2002/CS651-Project2/issues/24), [meeting minutes](https://github.com/LinnKhantCho2002/CS651-Project2/issues/44), [instructor sign-in](https://github.com/LinnKhantCho2002/CS651-Project2/issues/45) and the [deliverables tracker](https://github.com/LinnKhantCho2002/CS651-Project2/issues/46). Earlier RW-01 issue #1 is closed outside the board.
