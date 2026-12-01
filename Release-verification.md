@@ -18,7 +18,7 @@ Later on November 30, revision `roomwise-account-4d5e651451c0` received 100% of 
 
 ## Scope of the November 30 checks
 
-The [[Demonstration of Application working]] shows Linn’s photo-and-voice run through saving, Shubham’s typed bedroom goal and its 2D and 3D layouts, Priyansh’s matching floor plan and 3D room, and earlier Google Photos imports from two accounts. The checks did not establish how results changed when only the room photo or only the spoken goal changed. The sign-in and Google Photos checks covered enrolled test accounts. Anyone can explore the [example room](https://roomwise-348532082235.us-west1.run.app/app.html?example=1#editor).
+The [[Demonstration of Application working]] shows Linn’s photo-and-voice run through saving, Shubham’s typed bedroom goal and its 2D and 3D layouts, Priyansh’s two living-room photos, 2D and 3D results and saved-project library, and earlier Google Photos imports from two accounts. In a separate three-run Cloud Run comparison, adding a desk-area crop increased the inventory from four pieces to eight with the same memo. Replacing only the memo changed the transcript from a desk-by-window request to a reading-chair request. The sign-in and Google Photos checks covered enrolled test accounts. Anyone can explore the [example room](https://roomwise-348532082235.us-west1.run.app/app.html?example=1#editor).
 
 The [[analytics reports|Analytics-Logging]] describe measured activity across browsers and accounts. The number of distinct outside testers could not be verified from those events.
 

@@ -50,13 +50,51 @@ In the 3D view, the desk is selected and its rotation control reads 90°. Both v
 
 ## Priyansh Patel’s living-room layout
 
-Priyansh’s floor plan shows a three-seater sofa facing a coffee table, with the door area at the upper left. The inspector places the selected sofa at X = 1.20 m and Y = 2.16 m, with 0° rotation. His verified account name is visible in the sidebar. His email address is redacted.
+**First room.** In Priyansh’s signed-in Cloud Run session, the editor shows the first photo and the status **Reading your room photos…**. The photo shows a gray sofa, a low coffee table with an irregular outline and pink upholstered seating.
 
-![Priyansh’s 2D floor plan with the three-seater sofa selected](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/priyansh-floor-plan.png)
+![First living-room photo with analysis in progress](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/priyansh-first-photo.png)
 
-The 3D view shows the same selection and coordinates. From this angle, the table is in front of the sofa and the smaller pieces along the far wall are visible.
+The 2D plan labels the three-seater sofa and coffee table. Its simplified footprints approximate their shapes. The 2D and 3D inspectors both place the selected sofa at X = 1.20 m and Y = 2.16 m with 0° rotation.
 
-![Priyansh’s 3D view with the same sofa selected and the same coordinates in the inspector](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/priyansh-3d-layout.png)
+![First floor plan with the three-seater sofa selected](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/priyansh-floor-plan.png)
+
+![Same sofa and coordinates in the 3D inspector](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/priyansh-3d-layout.png)
+
+**Second room.** A different photo shows seating around a fireplace. Its floor plan labels a leather sofa and an upholstered sofa on opposite sides, a leather pouf and a coffee table with clipped corners. The selected upholstered sofa faces left at 90°.
+
+![Second living-room photo shown during analysis](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/priyansh-second-photo.png)
+
+![Second floor plan with two facing sofas and the upholstered sofa selected](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/priyansh-second-floor-plan.png)
+
+**Saved projects.** Priyansh’s library lists two projects, named **2** and **1**, each with **History**, **Open** and **Delete** controls.
+
+![Two projects listed in Priyansh’s saved-layout library](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/priyansh-saved-rooms.png)
+
+## Changing the photos and voice memo
+
+On November 30, Linn used the deployed editor to analyze the same sample room three times. Google Photos supplied two crops of one sample image, one showing the seating area and one showing the desk. Each run used an uploaded synthesized voice memo. The room dimensions were left at their defaults.
+
+![Google Photos Picker with the seating-area and desk-area crops selected](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/input-comparison-picker.png)
+
+| Run | Selected photos | Spoken request | What Roomwise returned |
+| --- | --- | --- | --- |
+| 1 | Seating area | Move the desk near the window, keep the entrance clear and retain the sofa and coffee table. | Four pieces: sofa, coffee table, side table and floor lamp. |
+| 2 | Seating area and desk area | Same seven-second memo as run 1. | Eight pieces. The review added a bookshelf, desk, desk chair and armchair. |
+| 3 | Same two photos as run 2 | Move the reading chair next to the bookcase and keep the desk in place. | Eight pieces. The transcript reflected the new four-second memo, and the requested change became moving the reading chair next to the bookcase. |
+
+**Run 1.** The review shows the seating photo, four detected pieces and the desk-by-window transcript. The desk appears in the spoken goal before it appears in the photos.
+
+![Single-photo review with four pieces and the first memo’s transcript and goals](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/input-comparison-one-photo.png)
+
+**Run 2.** The review now shows both photo filenames and eight pieces. The transcript still requests a desk near the window. The floor plan labels all eight items.
+
+![Two-photo review with eight pieces and the unchanged desk-by-window transcript](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/input-comparison-two-photos.png)
+
+![Floor plan labeling all eight pieces, including the bookshelf, desk, desk chair and armchair](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/input-comparison-eight-items.png)
+
+**Run 3.** The two photo filenames remain visible alongside the new transcript: “Move the reading chair next to the bookcase. Keep the desk where it is.” Roomwise flagged uncertainty about the room boundaries. These three runs illustrate how the editor responded to these inputs. The floor plans use estimated geometry.
+
+![Same two photo filenames with the new reading-chair transcript](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/input-comparison-new-memo.png)
 
 ## Recording a memo in the current editor
 
