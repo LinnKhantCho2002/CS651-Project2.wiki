@@ -23,6 +23,8 @@ Roomwise turns photos of a room into an editable room plan. A single photo from 
 
 [[Release verification|Release-verification]] covers the deployed build, component tests, issue closeout and outstanding submission evidence.
 
+The [[Description]] page shows the system and its ADK agents. [[Demonstration of Application working]] follows a saved room from photo and voice input to the applied layout. [[Google Database]] shows the corresponding types of data operations in the Firestore console.
+
 ## Required pages
 
 | Page | Rubric points |
