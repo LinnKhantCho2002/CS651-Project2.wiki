@@ -34,6 +34,20 @@ The agents run inside the Roomwise Cloud Run service. The November 30 deployment
 
 ![Firestore console showing the edited test project and desk position](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/firestore-after.png)
 
+## Shubham Malviya’s bedroom layout
+
+Shubham used Roomwise on Cloud Run with a bedroom photo and a typed goal. He wanted to orient his bed toward the window and move his workspace away from the clutter. The voice recorder is idle in this capture.
+
+![Shubham’s bedroom photo and typed goal in the room editor](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/shubham-brief.png)
+
+The 2D plan shows the bed on the right, the desk and office chair on the left, and the door area in the upper-left corner. The displayed plan measures 4.8 m by 4.0 m. These are the editor’s dimensions. The screenshots do not establish the room’s measured size.
+
+![Bedroom floor plan with the bed, desk, office chair and door area](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/shubham-floor-plan.png)
+
+In the 3D view, the desk is selected and its rotation control reads 90°. Both views let the user inspect the furniture arrangement from a different angle.
+
+![Bedroom in 3D with the desk selected and its rotation control visible](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/shubham-3d-layout.png)
+
 ## Recording a memo in the current editor
 
 In a separate November 30 local browser check, Chrome supplied synthetic microphone input to the application’s native recorder. At three seconds, the editor showed the running timer and **Stop recording**. Stopping produced a clip that played in the browser. This check used no model calls. The production result above used the uploaded memo.
