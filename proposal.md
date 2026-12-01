@@ -1,6 +1,6 @@
 # proposal
 
-**[Download the proposal (PDF, 11 pages)](https://github.com/user-attachments/files/35638681/Roomwise-Project2-Proposal.pdf)** · Dated October 11, 2026 · Team: Sean, Priyansh, Shubham, Linn
+**[Download the proposal (PDF, 11 pages)](https://github.com/user-attachments/files/35638681/Roomwise-Project2-Proposal.pdf)** · Dated October 11, 2026 · Team: Sean Farmer ~ sean10203040, Priyansh Patel ~ priyanshpatel-ux, Shubham Malviya ~ Decoy-Devil, Linn Khant Cho ~ LinnKhantCho2002
 
 The PDF is the team's proposal draft ("Proposed design for team review"). It covers the app's purpose, Google sign-in and Google Photos access, Gemini photo and audio processing, the three-agent ADK design, the Firestore structure, reuse of the Project 1 frontend, three interface mockups, the system diagram and the flow of control.
 
