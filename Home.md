@@ -19,7 +19,7 @@ The example is open to everyone. Google sign-in and Google Photos access are ava
 | [Code conventions](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/Code-Styling-and-Comments) | Naming, comments, validation and tests |
 | [Original proposal](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/proposal) | The original design and interface mockups |
 | [Release verification](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/Release-verification) | Browser, deployment and integration checks for the November 30 release |
-| [Presentation](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/YouTube-Video) | Presentation slides and recording availability |
+| [Presentation](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/YouTube-Video) | Presentation slides and the recorded Roomwise walkthrough |
 
 ## Project team
 
