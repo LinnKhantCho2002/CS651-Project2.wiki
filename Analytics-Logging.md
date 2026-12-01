@@ -110,6 +110,8 @@ The `finally` block writes the entry whether the provider call succeeds or throw
 
 The OAuth, Picker, and image entries show that authentication and photo retrieval completed in the sampled flow. Photo analysis took about 13.7 seconds in that flow, compared with 2.7 seconds for audio analysis. The failed layout call spent about 41.7 seconds before reporting failure. A separate layout call completed in about 2.7 seconds. These entries identify the slow operation and its outcome. Establishing the cause or a typical latency would require additional evidence.
 
+The November 27 GA4 Events report showed 11 `gemini_api_call` events. This confirms receipt in GA4 separately from HTTP delivery in Cloud Logging.
+
 ## Version 2: report read November 29, 2026 (30-day and 7-day totals)
 
 **[Download the Version 2 report (PDF, 10 pages)](https://github.com/user-attachments/files/35638683/Analytics.Logging-10-page-2026-11-29.pdf)**

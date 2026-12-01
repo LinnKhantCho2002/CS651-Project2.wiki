@@ -3,7 +3,7 @@
 - **YouTube video (unlisted):** _link to be added after upload_
 - **Presentation slides (PDF, 11 slides):** [Download Presentation.pdf](https://github.com/user-attachments/files/35650787/Presentation.pdf)
 
-The video follows the order required by the course, using the class slides as the introduction to each section:
+The planned video follows the order required by the course, using the class slides as the introduction to each section:
 
 1. **Introduction:** team members' full names, CS651, Roomwise
 2. **Proposal:** what we achieved and didn't; ERN; Cloud Run; Firestore; how images are analyzed (Gemini on Vertex AI); what data is stored and shown. See [[proposal]]
@@ -12,4 +12,4 @@ The video follows the order required by the course, using the class slides as th
 5. **Cloud Run dashboard:** usage in the Google Cloud console
 6. **Database usage:** Firestore before and after creating and changing data. See [[Google Database]]
 7. **Summary:** what didn't work and why, improvements, what we learned
-8. **Analytics:** see [[Analytics+Logging]]
+8. **Analytics:** see [[Analytics and logging|Analytics-Logging]]

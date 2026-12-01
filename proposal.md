@@ -28,7 +28,7 @@ The PDF contains one mockup per screen:
 | Gemini analysis of photos and audio (not a browser transcript) | Yes, two separate model calls on Vertex AI |
 | ADK workflow: Requirements, Layout and Explanation agents with a geometry validation tool | Yes (issues [#41](https://github.com/LinnKhantCho2002/CS651-Project2/issues/41)–[#43](https://github.com/LinnKhantCho2002/CS651-Project2/issues/43)) |
 | Firestore projects, analyses and plan history with full CRUD | Yes |
-| GA4 (client and server) and Cloud Logging | Yes; see [[Analytics+Logging]] |
+| GA4 (client and server) and Cloud Logging | Yes; see [[Analytics and logging|Analytics-Logging]] |
 | Launch from the Project 1 AWS site | Yes. The Project 1 site's Login link opens the Roomwise sign-in on Cloud Run ([Project 1 PR #1](https://github.com/LinnKhantCho2002/CS651-Project1-Part3/pull/1)). The updated site runs in the Learner Lab bucket `cs651-roomwise-lcho-fd7932e`. The original Part 3 bucket (`cs651-project1-part3-roomwise-20261005-ppatel-v2`) was hosted in Priyansh's personal AWS account, not his university Learner Lab account |
 | Raw media in private Cloud Storage if retention were needed | Not needed. Photos and recordings are processed in memory and never stored |
 

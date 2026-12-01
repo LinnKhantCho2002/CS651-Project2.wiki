@@ -1,6 +1,6 @@
 # Demonstration of Application working
 
-The full walkthrough is in the [[YouTube Video]]. This page lists what each part of the app does and the evidence that it works on the deployed service.
+The [[YouTube Video]] page links the presentation slides and tracks publication of the recording. [[Release-verification]] records the November 30 checks. This page lists what each part of the app does and the evidence that it works on the deployed service.
 
 ## Feature checklist
 
@@ -42,7 +42,7 @@ The full walkthrough is in the [[YouTube Video]]. This page lists what each part
 
 <img alt="Project recovered" src="https://raw.githubusercontent.com/LinnKhantCho2002/CS651-Project2/main/docs/evidence/sprint-2/live-project-recovered.png" />
 
-**Gemini photo and audio analysis in production (November 24).** Cloud Logging shows a photo analysis completing in 13.7 s and the audio analysis of the same request in 2.7 s, and ADK layout calls running. See [[Analytics+Logging]].
+**Gemini photo and audio analysis in production (November 24).** Cloud Logging shows a photo analysis completing in 13.7 s and the audio analysis of the same request in 2.7 s, and ADK layout calls running. See [[Analytics and logging|Analytics-Logging]].
 
 ## Photo-first check (November 30)
 

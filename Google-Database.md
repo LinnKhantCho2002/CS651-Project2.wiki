@@ -38,6 +38,6 @@ Roomwise uses **Cloud Firestore** (Native mode, Standard edition), the `(default
 
 <img alt="Firestore project document" src="https://raw.githubusercontent.com/LinnKhantCho2002/CS651-Project2/main/docs/evidence/sprint-2/firestore-live-project.png" />
 
-The [[YouTube Video]] shows a room before and after an edit, a new plan version appearing under `plans`, and a deleted room disappearing.
+The planned [[YouTube Video]] demonstration covers a room before and after an edit, a new plan version appearing under `plans`, and a deleted room disappearing.
 
 [Firestore code](https://github.com/LinnKhantCho2002/CS651-Project2/blob/main/backend/src/services/projects.js) · [Security rules](https://github.com/LinnKhantCho2002/CS651-Project2/blob/main/firestore.rules) · [Plan history design](https://github.com/LinnKhantCho2002/CS651-Project2/blob/main/docs/plan-history.md)

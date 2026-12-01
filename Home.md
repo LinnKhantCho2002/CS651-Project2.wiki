@@ -21,6 +21,8 @@ Roomwise turns photos of a room into an editable room plan. A single photo from 
 | Issue board | https://github.com/users/LinnKhantCho2002/projects/1 |
 | Deliverables tracker | [#46](https://github.com/LinnKhantCho2002/CS651-Project2/issues/46) |
 
+[[Release verification|Release-verification]] covers the deployed build, component tests, issue closeout and outstanding submission evidence.
+
 ## Required pages
 
 | Page | Rubric points |
@@ -33,6 +35,6 @@ Roomwise turns photos of a room into an editable room plan. A single photo from 
 | [[Code Styling and Comments]] | 20 |
 | [[Code]] | 5 |
 | [[YouTube Video]] | 30 |
-| [[Analytics+Logging]] | Analytics report (50) |
+| [[Analytics and logging|Analytics-Logging]] | Analytics report (50) |
 
 Course requirements: [Project 2](https://borg.csueastbay.edu/~grewe/CS651/Project2New.html) · [Analytics](https://borg.csueastbay.edu/~grewe/CS651/Projects/Project1_Analytics.html)

@@ -1,6 +1,6 @@
 # Description
 
-Roomwise is an ERN single-page application (Express, React, Node.js). One Docker container on **Google Cloud Run** serves both the React frontend and the Express API from the same HTTPS origin. Users reach it from the **Login** link on our Project 1 site on AWS S3.
+Roomwise is an ERN single-page application (Express, React, Node.js). One Docker container on **Google Cloud Run** serves both the React frontend and the Express API from the same HTTPS origin. Users reach it from **Plan my room** or **Login** on the Project 1 S3 front page. **Roomwise** and **Home** return there from Project 2.
 
 ## How a request flows
 
@@ -19,7 +19,7 @@ Credentials for OAuth and analytics come from **Secret Manager**. The Docker ima
 
 ## Issue board progress
 
-Every application source file has its own GitHub issue ([component-to-issue map](https://github.com/LinnKhantCho2002/CS651-Project2/blob/main/docs/component-issues.md)). Work moved across the [issue board](https://github.com/users/LinnKhantCho2002/projects/1) as follows. The counts reflect the filter visible in each capture.
+Every application source file has its own GitHub issue ([component-to-issue map](https://github.com/LinnKhantCho2002/CS651-Project2/blob/main/docs/component-issues.md)). Work moved across the [issue board](https://github.com/users/LinnKhantCho2002/projects/1) as follows. The counts reflect the filter visible in each capture. See [[Release-verification]] for the November 30 closeout.
 
 | Captured (Pacific) | Scope | What changed |
 | --- | --- | --- |
