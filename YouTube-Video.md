@@ -1,9 +1,7 @@
 # YouTube Video
 
-> **Pending.** The unlisted YouTube link and the presentation PDF will be added here once the video is recorded and uploaded.
-
-- **YouTube video (unlisted):** _link to be added_
-- **Presentation (PDF):** _to be added_
+- **YouTube video (unlisted):** _link to be added after upload_
+- **Presentation slides (PDF, 11 slides):** [Download Presentation.pdf](https://github.com/user-attachments/files/35650787/Presentation.pdf)
 
 The video follows the order required by the course, using the class slides as the introduction to each section:
 
