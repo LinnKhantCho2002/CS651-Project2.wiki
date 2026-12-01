@@ -48,6 +48,16 @@ In the 3D view, the desk is selected and its rotation control reads 90°. Both v
 
 ![Bedroom in 3D with the desk selected and its rotation control visible](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/shubham-3d-layout.png)
 
+## Priyansh Patel’s living-room layout
+
+Priyansh’s floor plan shows a three-seater sofa facing a coffee table, with the door area at the upper left. The inspector places the selected sofa at X = 1.20 m and Y = 2.16 m, with 0° rotation. His verified account name is visible in the sidebar. His email address is redacted.
+
+![Priyansh’s 2D floor plan with the three-seater sofa selected](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/priyansh-floor-plan.png)
+
+The 3D view shows the same selection and coordinates. From this angle, the table is in front of the sofa and the smaller pieces along the far wall are visible.
+
+![Priyansh’s 3D view with the same sofa selected and the same coordinates in the inspector](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/priyansh-3d-layout.png)
+
 ## Recording a memo in the current editor
 
 In a separate November 30 local browser check, Chrome supplied synthetic microphone input to the application’s native recorder. At three seconds, the editor showed the running timer and **Stop recording**. Stopping produced a clip that played in the browser. This check used no model calls. The production result above used the uploaded memo.

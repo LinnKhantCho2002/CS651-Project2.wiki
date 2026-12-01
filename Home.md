@@ -11,7 +11,7 @@ The example is open to everyone. Google sign-in and Google Photos access are ava
 | Page | What you’ll find |
 | --- | --- |
 | [Getting started](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/Intro) | How to go from a room photo to an editable layout |
-| [Room walkthrough](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/Demonstration-of-Application-working) | Two room walkthroughs covering photo and voice input, a typed bedroom goal, and 2D and 3D layouts |
+| [Room walkthrough](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/Demonstration-of-Application-working) | Roomwise results from Linn, Shubham and Priyansh, including photo and voice input and 2D and 3D layouts |
 | [Architecture and development](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/Description) | The system diagram, the three planning agents, source files and development history |
 | [Firestore database](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/Google-Database) | What Firestore stores and how a room changes when the user edits it |
 | [Analytics and logging](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/Analytics-Logging) | Usage charts, interpretation, measurement limits and API logs |
