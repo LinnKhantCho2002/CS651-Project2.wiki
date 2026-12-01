@@ -11,7 +11,7 @@ Roomwise uses **Cloud Firestore** (Native mode, Standard edition), the `(default
 | Location | Created when | Contents |
 | --- | --- | --- |
 | `users/{uid}/analyses/{analysisId}` | After **Analyze room**, before the first save | Temporary structured photo and voice results, with `expiresAt` (deleted automatically after 24 hours) |
-| `users/{uid}/projects/{projectId}` | After **Save room** | Room name, dimensions, door and windows, furniture positions and sizes (`items`), reviewed goals and corrections (`review`), `createdAt`, `updatedAt`, `planVersionCount`, `latestPlanId` |
+| `users/{uid}/projects/{projectId}` | After **Save room** | Room name, dimensions, door and windows, furniture positions and sizes (`items`), reviewed goals and corrections (`review`, whose geometry is marked estimated or confirmed), `createdAt`, `updatedAt`, `planVersionCount`, `latestPlanId` |
 | `users/{uid}/projects/{projectId}/analyses/{analysisId}` | On the first save | The original Gemini result, kept unchanged: photo observations, transcript, goals, model and time. Corrections live on the parent's `review` |
 | `users/{uid}/planningDrafts/{recommendationId}` | After **Suggest a new layout** | Temporary ADK suggestion with its sources and expiry |
 | `users/{uid}/projects/{projectId}/recommendations/{recommendationId}` | When a room or version is saved with an applied suggestion | The adopted arrangement and its explanations |
