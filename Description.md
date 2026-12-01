@@ -4,24 +4,7 @@ Roomwise is an ERN single-page application (Express, React, Node.js). One Docker
 
 ## Deployed system architecture
 
-```mermaid
-flowchart TD
-    S3["Project 1 · AWS S3 front page"] -->|Plan my room| UI["React room editor in the browser"]
-    UI -->|Firebase ID token and room requests| API
-    subgraph Run["Project 2 · one Cloud Run service"]
-        API["Express API"] -->|Media analysis| Media["Photo inventory and optional voice analysis"]
-        API -->|Request a layout suggestion| Req["ADK Requirements agent"]
-        Req --> Lay["ADK Layout agent"] --> Check["Validate room bounds, overlaps and clearance"]
-        Check --> Explain["ADK Explanation agent"]
-    end
-    API -->|Verify identity| Auth["Firebase Authentication"]
-    API -->|Separate consent and selected images| Picker["Google OAuth and Photos Picker"]
-    Media -->|Photo call and optional audio call| Vertex["Gemini on Vertex AI"]
-    API -->|Save and reopen by user ID| DB[("Cloud Firestore")]
-    API -->|Events and request logs| Obs["GA4 and Cloud Logging"]
-    UI -. Browser events .-> Obs
-    Lay -. Model calls .-> Vertex
-```
+![Deployed system diagram from the AWS entry site through React and Express to Google services, Firestore and the three ADK stages](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/deployed-architecture.png)
 
 Cloud Run serves the React bundle. The browser can supply device photos, a typed goal or a fresh recording. Express fetches selections from Google Photos after consent. Gemini returns observations to the editor for the first draft. When the user asks for a suggestion, all three ADK agents use Gemini; the geometry check runs in code before the explanation. The editor previews the suggestion, and saving writes the room to Firestore. React also sends browser events to GA4. [Media route](https://github.com/LinnKhantCho2002/CS651-Project2/blob/main/backend/src/routes/workspace.js) · [Agent workflow](https://github.com/LinnKhantCho2002/CS651-Project2/blob/main/backend/src/services/planner.js)
 

@@ -37,6 +37,6 @@ The [[Description]] page shows the system and its ADK agents. [[Demonstration of
 | [[Code Styling and Comments]] | 20 |
 | [[Code]] | 5 |
 | [[YouTube Video]] | 25 |
-| [[Analytics+Logging|Analytics-Logging]] | Canvas rows total 45: implementation 15, visualization 5, interpretation 5, limitations 5, logging 15 |
+| [Analytics+Logging](https://github.com/LinnKhantCho2002/CS651-Project2/wiki/Analytics-Logging) | Canvas rows total 45: implementation 15, visualization 5, interpretation 5, limitations 5, logging 15 |
 
 Course requirements: [Project 2](https://borg.csueastbay.edu/~grewe/CS651/Project2New.html) · [Analytics](https://borg.csueastbay.edu/~grewe/CS651/Projects/Project1_Analytics.html)
