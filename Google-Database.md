@@ -16,7 +16,7 @@ Roomwise uses **Cloud Firestore** (Native mode, Standard edition), the `(default
 | `users/{uid}/planningDrafts/{recommendationId}` | After **Suggest a new layout** | Temporary ADK suggestion with its sources and expiry |
 | `users/{uid}/projects/{projectId}/recommendations/{recommendationId}` | When a room or version is saved with an applied suggestion | The adopted arrangement and its explanations |
 | `users/{uid}/projects/{projectId}/plans/{versionId}` | After **Save plan version** | Snapshot that never changes: `number`, `label`, layout, validation results, `createdAt`, `source` |
-| `analysisUsage/{UTC-date}` | Each analysis or planning request | Daily counters that cap paid model calls (hashed user references only) |
+| `analysisUsage/{UTC-date}` and `planUsage/{UTC-date}` | Each analysis or planning request, respectively | Daily counters that cap paid model calls (hashed user references only) |
 | `analyticsDaily/{UTC-date}` | As tracked actions complete | Daily action counts for the analytics dashboard, with no user or room identifiers |
 
 **Not stored:** raw photos, voice recordings, Google Photos tokens and Photos URLs. They are held in memory only while processing.
@@ -31,6 +31,34 @@ Roomwise uses **Cloud Firestore** (Native mode, Standard edition), the `(default
 | Save changes | `PATCH /api/projects/:id` → 200 | Updates the **same** document: new `items`, newer `updatedAt`, same ID and `createdAt`. The original analysis is untouched |
 | Save plan version | `POST /api/projects/:id/plans` | A transaction adds a numbered snapshot and updates the parent's counter |
 | Delete | `DELETE /api/projects/:id` → 204 | Marks the room, removes its child documents, then the room itself, retrying if child cleanup fails |
+
+## Queries executed by the application
+
+Express takes the user ID from the verified session. In the examples below, `owner` is the Firestore document `users/{uid}` and `project` is its `projects/{projectId}` document.
+
+| User action | Firestore SDK operations |
+| --- | --- |
+| List and open rooms | `owner.collection('projects').orderBy('updatedAt', 'desc').limit(100).get()`, then `project.get()` for the selected room. Rooms being deleted are omitted. |
+| Review saved analysis | Read the owned staged analysis by ID or retrieve `project.collection('analyses').doc(analysisId).get()` for the saved original. |
+| Create or edit | Inside one transaction, `transaction.get(project)` followed by `transaction.set(project, …)`. Creating sets both timestamps. Editing preserves `createdAt` and advances `updatedAt`. When adopting staged analysis, the transaction creates the permanent child and deletes the staged copy. |
+| List or reopen versions | `project.collection('plans').orderBy('number', 'desc')`, with `startAfter(anchor)` for later pages and `limit(21).get()`. Return up to 20 versions. Read one selected version with `.doc(versionId).get()`. |
+| Remove a room | Mark the parent as deleting in a transaction. Recursively delete `plans`, `recommendations` and `analyses`, then delete the parent document. |
+
+## Before and after an edit in the Firestore console
+
+On November 30 Pacific time, the real Express project endpoints ran locally under an isolated test identity and wrote to the project’s live Firestore database. The following console screenshots follow one disposable document. Times displayed in its stored fields are UTC.
+
+**Create.** `POST /api/projects` returned 201. The room was named *Reading corner* and the desk’s x-coordinate was 1.0 m.
+
+![Firestore document immediately after creating Reading corner](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/firestore-before.png)
+
+**Edit.** `PATCH /api/projects/:id` returned 200. The same document became *Reading corner by the window* and the desk moved to x = 1.5 m. The creation timestamp stayed fixed and the update timestamp advanced.
+
+![Same document after renaming the room and moving the desk](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/firestore-after.png)
+
+**Delete.** `DELETE /api/projects/:id` returned 204. The console reported the document absent, and an independent Firestore read confirmed its removal.
+
+![Firestore console reports the selected test document no longer exists](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/firestore-deleted.png)
 
 ## Seeing it in the console
 

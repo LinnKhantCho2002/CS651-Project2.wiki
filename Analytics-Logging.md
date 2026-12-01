@@ -21,6 +21,8 @@ Client instrumentation covers sanitized page visits, signed-in workspace usage, 
 
 The report plots daily active users, completed analyses, and project saves over November 18–26, 2026, Pacific time. These were the complete dates in the November 27 GA4 reading. On November 24 the property recorded 56 active users, one completed analysis, and one save. A second save occurred November 18. GA4 does not identify who received an invitation. The team’s recruited-user count remains unverified. The PDF provides the interpretation and limitations for each metric and the frontend and backend log examples below. [Course analytics rubric](https://borg.csueastbay.edu/~grewe/CS651/Projects/Project1_Analytics.html)
 
+![Daily GA4 active users, completed analyses and project saves, November 18–26, Pacific dates](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/ga4-daily.png)
+
 #### 1.1 Daily active users
 
 **1.1.a Graph.** Page 1 of the PDF plots distinct GA4 active users per Pacific date.
@@ -107,6 +109,11 @@ The `finally` block writes the entry whether the provider call succeeds or throw
 | 20:29:27 | Google Photos `image` | HTTP 200 | 484 ms |
 | 20:30:33 | Gemini `photo_analysis` | Completed | 13,664 ms |
 | 20:30:36 | Gemini `audio_analysis` | Completed | 2,720 ms |
+| 20:31:51 | Gemini / ADK `room_requirements` | Completed | 2,802 ms |
+| 20:31:57 | Gemini / ADK `room_layout` | Completed | 5,741 ms |
+| 20:32:04 | Gemini / ADK `room_explanation` | Completed | 7,445 ms |
+
+The final three rows share a request on revision `roomwise-00034-wuy`. In this example, the explanation took the longest of the three stages. [Sanitized Cloud Logging export](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/adk-execution.json) · [[Demonstration of Application working]]
 
 The OAuth, Picker, and image entries show that authentication and photo retrieval completed in the sampled flow. Photo analysis took about 13.7 seconds in that flow, compared with 2.7 seconds for audio analysis. The failed layout call spent about 41.7 seconds before reporting failure. A separate layout call completed in about 2.7 seconds. These entries identify the slow operation and its outcome. Establishing the cause or a typical latency would require additional evidence.
 
@@ -123,6 +130,8 @@ This version is Sean's GA4 dashboard report. It uses GA4 totals read from the Ro
 | Active users | 61 | 56 |
 | Sessions | 70 | 61 |
 | Page views | 244 | 219 |
+
+![GA4 counts for the nested 30-day and 7-day reporting windows ending November 29](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/ga4-overlapping-windows.png)
 
 ### Metric 1: Active users
 **Graph:** page 3 of the PDF. **Trend:** 56 of the 61 users (91.8%) were active in the last week, consistent with recent recruitment. **Limitations:** this is not retention; the same person can appear in both windows, and cookies, privacy settings and multiple devices affect the count. The roughly 100 people the team invited are an estimate, not a denominator.

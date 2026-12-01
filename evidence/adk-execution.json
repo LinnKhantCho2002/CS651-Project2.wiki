@@ -1,0 +1,23 @@
+[
+  {
+    "utc": "2026-11-24T20:31:51.547328Z",
+    "revision": "roomwise-00034-wuy",
+    "stage": "room_requirements",
+    "outcome": "completed",
+    "durationMs": 2802
+  },
+  {
+    "utc": "2026-11-24T20:31:57.298182Z",
+    "revision": "roomwise-00034-wuy",
+    "stage": "room_layout",
+    "outcome": "completed",
+    "durationMs": 5741
+  },
+  {
+    "utc": "2026-11-24T20:32:04.852481Z",
+    "revision": "roomwise-00034-wuy",
+    "stage": "room_explanation",
+    "outcome": "completed",
+    "durationMs": 7445
+  }
+]

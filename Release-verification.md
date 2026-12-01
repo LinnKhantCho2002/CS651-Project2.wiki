@@ -16,7 +16,7 @@ Checked November 30, 2026. Start on the [Project 1 front page](https://cs651-roo
 
 | Item | What is still needed |
 | --- | --- |
-| Presentation and demonstration | The [[YouTube Video]] page links the slides. A playable unlisted video and the two presenters’ separate fresh-photo, changed-voice and save/reopen demonstrations still need a published reference. |
+| Presentation and demonstration | The [[YouTube Video]] page links the slides. A playable unlisted video and Shubham’s independent result and the controlled changed-photo and changed-voice comparisons still need a published reference. Linn’s November 24 room, voice memo, Gemini results, ADK output and saved layout are now shown in [[Demonstration of Application working]]. |
 | Access | Earlier enrolled accounts exercised Google sign-in and Photos. Direct confirmation of the professor’s production sign-in and Photos selection remains outstanding. |
 | Analytics participants | GA4 reports usage across browsers and accounts. A dated recruitment or observation record is needed to verify how many distinct outside testers participated. |
 | Meeting and submission records | Dated meeting minutes with attendees, decisions and owners, the original Canvas proposal confirmation and the final submission receipt remain unverified. |

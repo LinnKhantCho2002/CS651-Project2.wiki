@@ -8,6 +8,12 @@ The PDF is the team's proposal draft ("Proposed design for team review"). It cov
 
 Roomwise helps people rearrange the furniture they already own. The user selects photos of a room from Google Photos and records a short spoken description of what they want, for example: *"Keep my sofa and desk, make more room near the door, and give me a quieter work corner."* Gemini analyzes the photos and the recording, the user confirms measurements, and an ADK workflow proposes an editable arrangement with reasons and warnings. Roomwise works with still photos and short voice recordings only, not video.
 
+## Proposed system architecture
+
+![Original proposal diagram showing the React frontend, Express, Google Photos, Gemini, the three ADK agents and Firestore](https://raw.githubusercontent.com/wiki/LinnKhantCho2002/CS651-Project2/evidence/proposed-system.png)
+
+Figure from page 8 of the linked proposal PDF. The [[Description]] page diagrams the deployed implementation, including the optional voice brief and device uploads.
+
 ## Interface mockups
 
 The PDF contains one mockup per screen:
