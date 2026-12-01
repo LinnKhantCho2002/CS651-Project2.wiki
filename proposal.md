@@ -23,7 +23,8 @@ The PDF contains one mockup per screen:
 | ERN stack reusing the Project 1 React editor | Yes. Express and React served from one Cloud Run service |
 | Google sign-in through Firebase; Express verifies ID tokens | Yes |
 | Separate Google Photos OAuth consent and Photos Picker | Yes |
-| Fresh microphone recording with playback | Yes |
+| Fresh microphone recording with playback | Yes. Since November 30 the voice brief is optional: a single photo is enough, and a goal can be typed instead |
+| Photos from Google Photos | Yes, and photos can also be uploaded from the device |
 | Gemini analysis of photos and audio (not a browser transcript) | Yes, two separate model calls on Vertex AI |
 | ADK workflow: Requirements, Layout and Explanation agents with a geometry validation tool | Yes (issues [#41](https://github.com/LinnKhantCho2002/CS651-Project2/issues/41)–[#43](https://github.com/LinnKhantCho2002/CS651-Project2/issues/43)) |
 | Firestore projects, analyses and plan history with full CRUD | Yes |
